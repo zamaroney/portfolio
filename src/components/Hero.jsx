@@ -15,8 +15,9 @@ function Hero() {
       <h2>Zachary Maroney</h2>
 
       <p className="hero-description">
-        QA Automation Engineer specializing in test automation,
-        mobile and web testing, and release quality.
+        SDET and QA Automation Engineer specializing in
+        Java-based automation, Selenium frameworks,
+        API testing, and cross-platform quality assurance.
       </p>
 
       <div className="hero-actions">

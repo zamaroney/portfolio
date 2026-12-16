@@ -9,23 +9,27 @@ function About() {
 
       <div className="about-content">
         <p>
-          I'm a Quality Assurance Engineer with approximately
-          five years of experience testing web and mobile
-          applications across different platforms.
+          I'm an SDET and QA Automation Engineer with
+          experience developing automated testing solutions,
+          validating application functionality, and supporting
+          reliable software releases.
         </p>
 
         <p>
-          My experience includes developing automated test
-          solutions with Java and Selenium, performing API
-          validation, and executing manual and automated
-          testing to support reliable software releases.
+          My technical background includes Java, Selenium
+          WebDriver, data-driven automation frameworks,
+          API testing, and cross-platform application testing.
+          I've developed 500+ automated test scripts and
+          contributed to measurable improvements in test
+          coverage and production quality.
         </p>
 
         <p>
-          I enjoy working closely with developers, product
-          teams, and stakeholders to understand requirements,
-          identify risks, and help deliver dependable
-          software.
+          I approach quality engineering with a focus on
+          understanding application behavior, identifying
+          potential risks, investigating defects, and
+          collaborating with development teams to deliver
+          dependable software.
         </p>
       </div>
     </section>
