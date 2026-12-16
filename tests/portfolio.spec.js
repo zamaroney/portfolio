@@ -86,3 +86,45 @@ test('mobile navigation opens and closes correctly', async ({ page }) => {
 
   await expect(navigationLinks).toBeHidden()
 })
+
+
+test('professional experience displays employer and clients', async ({ page }) => {
+  await expect(page.getByRole('heading', { name: 'Cognizant' }))
+    .toBeVisible()
+
+  await expect(page.getByText('Client: Panera Bread'))
+    .toBeVisible()
+
+  await expect(
+    page.getByText(/Health Care Service Corporation/)
+  ).toBeVisible()
+})
+
+test('technical skills display important SDET technologies', async ({ page }) => {
+  await expect(page.locator('#skills')).toContainText('Java')
+  await expect(page.locator('#skills')).toContainText('Selenium WebDriver')
+  await expect(page.locator('#skills')).toContainText('Postman')
+  await expect(page.locator('#skills')).toContainText('BrowserStack')
+})
+
+test('education and certification information is displayed', async ({ page }) => {
+  await expect(page.locator('#education'))
+    .toContainText('Florida Gulf Coast University')
+
+  await expect(page.locator('#education'))
+    .toContainText('Azure Fundamentals')
+
+  await expect(page.locator('#education'))
+    .toContainText('Magna Cum Laude')
+})
+
+test('contact links have valid destinations', async ({ page }) => {
+  const emailLink = page.getByRole('link', { name: 'Email Me' })
+  const linkedInLink = page.getByRole('link', { name: 'LinkedIn' })
+  const githubLink = page.getByRole('link', { name: 'GitHub' })
+
+  await expect(emailLink).toHaveAttribute('href', /^mailto:/)
+  await expect(linkedInLink).toHaveAttribute('href', /^https:\/\//)
+  await expect(githubLink).toHaveAttribute('href', /^https:\/\//)
+})
+
